@@ -1,0 +1,93 @@
+{
+  "general": {
+    "platform_name": "RADA AI",
+    "company_name": "",
+    "timezone": "UTC",
+    "date_format": "YYYY-MM-DD",
+    "language": "en",
+    "theme": "dark",
+    "region": "auto",
+    "logo_url": "/uploads/logo.png"
+  },
+  "ai": {
+    "confidence_threshold": 0.4,
+    "iou_threshold": 0.5,
+    "model": "yolov8m.pt",
+    "custom_model_path": "",
+    "fps_limit": 30,
+    "tracking": true,
+    "reid": false,
+    "classes": {
+      "person": true,
+      "vehicle": true,
+      "face": false,
+      "crowd": false,
+      "intrusion": false,
+      "loitering": false,
+      "fire_smoke": false,
+      "ppe": false,
+      "weapon": false,
+      "plate": false
+    }
+  },
+  "camera_defaults": {
+    "resolution": "1280x720",
+    "fps": 15,
+    "auto_reconnect": true,
+    "recording": false,
+    "storage_days": 7,
+    "snapshot_interval": 300
+  },
+  "notifications": {
+    "email": false,
+    "sms": false,
+    "whatsapp": false,
+    "webhook_url": "",
+    "slack_webhook": "",
+    "sound": false,
+    "desktop_push": false,
+    "severity_filter": [
+      "high",
+      "critical"
+    ]
+  },
+  "storage": {
+    "provider": "local",
+    "max_usage_gb": 100,
+    "auto_delete_days": 30,
+    "backup": false
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "role": "super_admin"
+    }
+  ],
+  "api": {
+    "api_key": "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022",
+    "webhook_enabled": false,
+    "erp_integration": false,
+    "crm_integration": false,
+    "mqtt_enabled": false,
+    "onvif_discovery": false
+  },
+  "billing": {
+    "plan": "Enterprise",
+    "cameras_allowed": 16,
+    "ai_models": 5,
+    "usage_cameras": 4
+  },
+  "security": {
+    "two_factor": false,
+    "session_timeout_minutes": 30,
+    "ip_whitelist": ""
+  },
+  "zone_settings": {
+    "draw_polygons": true,
+    "intrusion_zones": true,
+    "line_crossing": false,
+    "loitering_zones": true,
+    "counting_line": true
+  }
+}

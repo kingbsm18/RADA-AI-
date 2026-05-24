@@ -1,0 +1,10 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+uploads/
+maps/
+.vite/
+dist/
+hf_passkey.txt
